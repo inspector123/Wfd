@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Set Initial Password</h1>
+        <p>This password will be used to protect the file upload page.</p>
+        <form id="password-form">
+            <input type="password" id="password" placeholder="Enter password" required>
+            <div>
+                <input type="checkbox" id="show-password-checkbox">
+                <label for="show-password-checkbox">Show Password</label>
+            </div>
+            <button type="submit">Set Password</button>
+        </form>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+#password-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#password {
+    margin-bottom: 10px;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Settings</h1>
+        <div id="password-container">
+            <h2>Enter Password to Continue</h2>
+            <input type="password" id="password-input" placeholder="Password">
+            <button id="submit-password">Submit</button>
+            <p id="password-error" class="error-message"></p>
+        </div>
+
+        <div id="settings-container" style="display: none;">
+            <div class="setting">
+                <label for="default-path-input">Default Upload Path (absolute):</label>
+                <input type="text" id="default-path-input">
+                <button id="save-settings-btn">Save Settings</button>
+                <p id="settings-status" class="success-message"></p>
+            </div>
+             <p><a href="/">Back to Home</a></p>
+        </div>
+    </div>
+    <script src="settings.js"></script>
+</body>
+</html>

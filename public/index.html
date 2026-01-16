@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web File Drop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="password-container">
+        <h2>Enter Password</h2>
+        <input type="password" id="password-input" placeholder="Password">
+        <div class="show-password-container">
+            <input type="checkbox" id="show-password-checkbox">
+            <label for="show-password-checkbox">Show Password</label>
+        </div>
+        <button id="submit-password">Submit</button>
+        <p id="password-error" class="error-message"></p>
+    </div>
+
+    <div id="app-container" style="display: none;">
+        <div class="header-links">
+            <div class="full-path-container">
+                <input type="checkbox" id="full-path-checkbox" checked>
+                <label for="full-path-checkbox">Copy full path</label>
+            </div>
+            <a href="/settings.html">Settings</a>
+        </div>
+        <h1>Web File Drop</h1>
+        <div class="destination-container">
+            <label for="destination-input">Destination Folder (absolute path):</label>
+            <input type="text" id="destination-input" placeholder="Leave blank for default">
+        </div>
+        <div id="drop-zone">
+            <p>Drag & Drop files here or click to select</p>
+            <input type="file" id="file-input" style="display: none;" multiple>
+        </div>
+        <div id="status-container">
+            <div id="progress-container" style="display: none;">
+                <div id="progress-bar"></div>
+            </div>
+            <p id="status-message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
