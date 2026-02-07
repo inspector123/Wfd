@@ -144,12 +144,15 @@ app.post('/upload', (req, res) => {
             await fs.promises.mkdir(destPath, { recursive: true });
             
             const promises = req.files.map(file => {
-                const finalPath = path.join(destPath, file.originalname);
+                const decodedName = decodeURIComponent(file.originalname);
+                const finalPath = path.join(destPath, decodedName);
                 return fs.promises.rename(file.path, finalPath);
             });
 
-            const filenames = req.files.map(file => file.originalname);
+            const filenames = req.files.map(file => decodeURIComponent(file.originalname));
             await Promise.all(promises);
+
+            console.log('Uploaded files:', filenames);
 
             res.status(200).json({
                 success: true,
